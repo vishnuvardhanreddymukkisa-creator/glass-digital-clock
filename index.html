@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Morphism Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="clock-container">
+
+        <section class="clock-card">
+
+            <h1>Digital Clock</h1>
+            <p class="subtitle">A beautiful moment in time</p>
+
+            <!-- Digital Clock -->
+            <div class="digital-clock">
+                <span id="hours">00</span>
+                <span>:</span>
+                <span id="minutes">00</span>
+                <span>:</span>
+                <span id="seconds">00</span>
+                <span id="ampm" class="ampm">AM</span>
+            </div>
+
+            <!-- Date -->
+            <p id="date" class="date"></p>
+
+            <!-- Analog Clock -->
+            <div class="analog-clock">
+
+                <div class="number number-12">12</div>
+                <div class="number number-3">3</div>
+                <div class="number number-6">6</div>
+                <div class="number number-9">9</div>
+
+                <div class="hand hour-hand" id="hourHand"></div>
+                <div class="hand minute-hand" id="minuteHand"></div>
+                <div class="hand second-hand" id="secondHand"></div>
+
+                <div class="center-dot"></div>
+            </div>
+
+            <!-- Time Format Toggle -->
+            <button id="formatToggle" type="button">
+                Switch to 24-Hour Format
+            </button>
+
+            <p class="footer">Designed with HTML, CSS & JavaScript</p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
